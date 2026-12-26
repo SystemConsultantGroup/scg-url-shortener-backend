@@ -1,0 +1,8 @@
+# Allow only the files needed by bootJar.
+**
+!build.gradle
+!settings.gradle
+!gradlew
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+!src/main/
